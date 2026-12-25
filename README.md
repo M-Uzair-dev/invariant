@@ -4,6 +4,8 @@ A small payment processor, roughly a miniature Stripe. Stores create payments, u
 
 The balances are fake. The engineering isn't: the point of the project is to show that money is never lost, never created, never charged twice, and that the store always finds out, even when the process is killed with `SIGKILL` in the middle of any of it. There is a test suite that does exactly that.
 
+[Case study](https://uzairmanan.com/work/invariant.html) · [Crash testing it with SIGKILL](https://uzairmanan.com/blog/invariant-killing-it-on-purpose.html) · [The Prisma `limit` bug](https://uzairmanan.com/blog/invariant-a-limit-that-overwrote-a-payment.html)
+
 **NestJS · TypeScript · PostgreSQL · Prisma 7 · Redis · Vitest**
 
 ## How a payment flows
